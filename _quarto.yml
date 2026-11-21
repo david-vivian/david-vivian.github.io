@@ -5,6 +5,7 @@ project:
     - Vivian_CV.pdf
 website:
   title: "David A. Vivian"
+  open-graph: true
   navbar:
     background: "#1f4f4a"
     foreground: "#ffffff"

@@ -191,3 +191,8 @@ main h3 {
     align-self: center;
   }
 }
+
+/* The page description is for search results and link previews only */
+#title-block-header .description {
+  display: none;
+}

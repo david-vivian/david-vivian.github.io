@@ -1,5 +1,7 @@
 ---
 title: "David A. Vivian"
+description: "Environmental humanities, French and francophone studies, and Caribbean literature. Monograph: Decolonial Ecologies in Francophone Caribbean Literature: From Messiahs to Mangroves (Liverpool UP, under contract; expected 2027)."
+image: "https://david-vivian.github.io/data/imgs/headshot.jpg"
 format:
   html:
     theme:
@@ -11,7 +13,7 @@ format:
 ---
 
 ::: {.hero}
-![](data/imgs/headshot.png){.headshot width="140" height="170" fig-alt="Portrait of David A. Vivian"}
+![](data/imgs/headshot.jpg){.headshot width="140" height="170" fig-alt="Portrait of David A. Vivian"}
 
 ::: {.hero-text}
 [Environmental Humanities · French & Francophone Studies · Caribbean Studies]{.hero-fields}
@@ -36,7 +38,7 @@ In addition, I am editing two volumes on toxicity: _Toxic Narratives: Global Per
 
 <div class="about-photo">
 
-![](data/imgs/martinique-volcano.png){.about-img fig-alt="Green slopes of Mont Pelée, Martinique, under a blue sky"}
+![](data/imgs/martinique-volcano.jpg){.about-img fig-alt="Green slopes of Mont Pelée, Martinique, under a blue sky"}
 [Photo taken while hiking Martinique's Mont Pelée, January 2025]{.about-caption}
 
 </div>
@@ -46,12 +48,12 @@ In addition, I am editing two volumes on toxicity: _Toxic Narratives: Global Per
 
 ## Education {.section-title}
 
-- **Ph.D. in Comparative Literature and French**, University of California, Santa Barbara, 2023
+- **PhD in Comparative Literature and French**, University of California, Santa Barbara, 2023
   Dissertation: _From Messiahs to Mangroves: Towards a Caribbean Eco-Epistemology_ [[link](https://www.proquest.com/openview/e0214c5582408015f9e7a6c24c6fdab8/1?pq-origsite=gscholar&cbl=18750&diss=y)]
 
-- **M.A. in Comparative Literature and French**, University of California, Santa Barbara, 2018
+- **MA in Comparative Literature and French**, University of California, Santa Barbara, 2018
 
-- **B.A. in Literature**, University of California, Santa Cruz, 2015
+- **BA in Literature**, University of California, Santa Cruz, 2015
 
 
 ## Teaching Experience and Philosophy {.section-title}
@@ -123,7 +125,7 @@ I am committed to student-centered teaching in my courses, helping cultivate vit
 
 ### Book Review
 
-- "_Que peut Littérature quand elle ne peut ?_ par Patrick Chamoiseau" (review). _French Review_ 99.4 (2026). [[link](https://muse.jhu.edu/pub/1/article/990133/pdf)]
+- "_Que peut Littérature quand elle ne peut ?_ par Patrick Chamoiseau" (review). _French Review_ 99.4 (2026). [[link](https://muse.jhu.edu/pub/1/article/990133)]
 
 ### Under Review
 
@@ -197,7 +199,7 @@ I am committed to student-centered teaching in my courses, helping cultivate vit
 ---
 
 ::: {.column-screen}
-![](data/imgs/mangrove_website.png){.mangrove-footer fig-alt="Mangrove roots above water"}
+![](data/imgs/mangrove_website.jpg){.mangrove-footer fig-alt="Mangrove roots above water"}
 :::
 
 <style>
