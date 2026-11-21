@@ -37,7 +37,7 @@ In addition, I am editing two volumes on toxicity: _Toxic Narratives: Global Per
 <div class="about-photo">
 
 ![](data/imgs/martinique-volcano.png){.about-img fig-alt="Green slopes of Mont Pelée, Martinique, under a blue sky"}
-[Photo taken while hiking Martinique's Mont Pelée volcano, January 2025]{.about-caption}
+[Photo taken while hiking Martinique's Mont Pelée, January 2025]{.about-caption}
 
 </div>
 
