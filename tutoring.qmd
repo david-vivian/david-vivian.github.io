@@ -28,9 +28,9 @@ format:
 
 - French language instruction (beginning to advanced)
 
-- Graduate reading exams in French
-
 - Academic and professional writing in French
+
+- Graduate reading exams in French
 
 - AP and IB French
 
