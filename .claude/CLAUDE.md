@@ -27,6 +27,7 @@ This file lives in `.claude/` on purpose. Quarto renders every `.md` and `.qmd` 
 - Each page sets `format: html: theme: [cosmo, custom.scss]`. The home page also uses `toc: true` and `toc-location: left`.
 - `index.qmd` is the whole academic site on one page: hero block, About, Education, Teaching Experience and Philosophy, Publications (Monograph, Journal Articles, Edited Volumes, Book Chapter, Interviews, Book Review, Under Review), Public Writing, Selected Presentations, Fellowships and Awards, Service, Contact. Top-level sections after About use `{.section-title}`.
 - `teaching-demo.qmd` is unlisted: not in the navbar, `search: false`, and a `noindex` robots meta tag via `include-in-header`. Use the same pattern for any page David wants kept out of navigation and search engines. (Unlisted is not private: the source is public on GitHub.)
+- `tutoring.qmd` uses the same unlisted pattern by David's choice: it is shared by direct link only. Never link it from the navbar, `index.qmd`, or any other page, and do not remove its `noindex` or `search: false`.
 - The CV link on the home page has a cache-busting query, `Vivian_CV.pdf?v=YYYY-MM-DD`. When the PDF is replaced, update that date.
 - The front-matter `description` is for search results and link previews only; `custom.scss` hides it on the page.
 
