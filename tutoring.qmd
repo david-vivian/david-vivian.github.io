@@ -1,0 +1,69 @@
+---
+title: "French Tutoring"
+description: "French tutoring with David A. Vivian, PhD: conversation, language instruction, exam preparation, and academic writing."
+search: false
+format:
+  html:
+    theme:
+      - cosmo
+      - custom.scss
+    include-in-header:
+      text: |
+        <meta name="robots" content="noindex">
+---
+
+<!-- DRAFT. Items marked [TK] need David's input before this page goes live. -->
+
+::: {.hero}
+::: {.hero-text}
+[French Tutoring · Conversation · Exam Preparation · Academic Writing]{.hero-fields}
+
+[Individual lessons with a PhD in French and Comparative Literature]{.hero-tagline}
+
+[Email to inquire](mailto:davidavivian@gmail.com?subject=French%20tutoring%20inquiry){.hero-link}
+:::
+:::
+
+## What I Offer {.section-title}
+
+- Conversation practice
+
+- French language instruction, from beginning to advanced levels
+
+- DALF and TCF exam preparation
+
+- Graduate reading exams in French
+
+- Academic and professional writing in French
+
+- AP and IB French
+
+## About {.section-title}
+
+I hold a PhD in Comparative Literature and French from the University of California, Santa Barbara (2023), and have about ten years of experience teaching and tutoring French. I have taught at Soka University, Skidmore College, and UC Santa Barbara.
+
+## Rates {.section-title}
+
+All rates are per 60-minute session.
+
+- Conversation practice: $30
+
+- Language instruction: $50
+
+- AP and IB French: $45
+
+- [TK: rates for DALF/TCF preparation, graduate reading exams, and academic and professional writing]
+
+Packages: 5% off [TK: number of sessions]; 10% off [TK: number of sessions].
+
+## Policies {.section-title}
+
+- The first conversation, to discuss your goals, is free.
+
+- Please cancel or reschedule at least 24 hours in advance.
+
+- In-person sessions may include a travel fee of [TK: amount].
+
+## Contact {.section-title}
+
+To inquire or schedule a free introductory conversation, email [davidavivian@gmail.com](mailto:davidavivian@gmail.com?subject=French%20tutoring%20inquiry).
