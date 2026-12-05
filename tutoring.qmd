@@ -26,9 +26,7 @@ format:
 
 - Conversation practice
 
-- French language instruction, from beginning to advanced levels
-
-- DALF and TCF exam preparation
+- French language instruction (beginning to advanced)
 
 - Graduate reading exams in French
 
