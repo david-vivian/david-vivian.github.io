@@ -30,9 +30,9 @@ format:
 
 <div class="about-text">
 
-A specialist in Caribbean and francophone literatures, I situate much of my work within the environmental humanities. My first monograph _Decolonial Ecologies in Francophone Caribbean Literature: From Messiahs to Mangroves_ (Liverpool UP, under contract; expected 2027) develops the concept of "eco-epistemology." Against the instrumentalist legacies of colonial capitalism, I read authors such as Suzanne and Aimé Césaire, Patrick Chamoiseau, Maryse Condé, Édouard Glissant, Yanick Lahens, and Gisèle Pineau to elucidate a critique of social and ecological messianism, gesturing instead toward relational and decolonial alternatives.
+A specialist in Caribbean and francophone literatures, I situate much of my work within the environmental humanities. My first monograph, _Decolonial Ecologies in Francophone Caribbean Literature: From Messiahs to Mangroves_ (Liverpool UP, under contract; expected 2027), develops the concept of "eco-epistemology." Against the instrumentalist legacies of colonial capitalism, I read authors such as Suzanne and Aimé Césaire, Patrick Chamoiseau, Maryse Condé, Édouard Glissant, Yanick Lahens, and Gisèle Pineau to elucidate a critique of social and ecological messianism, gesturing instead toward relational and decolonial alternatives.
 
-In addition, I am editing two volumes on toxicity: _Toxic Narratives: Global Perspectives from the Environmental Humanities_ (Routledge Environmental Humanities series, expected 2027) and, with Lauren D. Ravalico, _Imagining Toxicity: Representations of Environmental Harm in Francophone Cultures_ (under contract with Liverpool UP). I am also translating the early work of Haitian writer Jacques Roumain, beginning with his story "Préface à la vie d'un bureaucrate" and working toward a volume that would gather the stories of _La Proie et l'ombre_, the novella _La Montagne ensorcelée_, and a selection of his journalism and poetry.
+In addition, I am editing two volumes on toxicity: _Toxic Narratives: Global Perspectives from the Environmental Humanities_ (Routledge Environmental Humanities series; expected 2027) and, with Lauren D. Ravalico, _Imagining Toxicity: Representations of Environmental Harm in Francophone Cultures_ (under contract with Liverpool UP). I am also translating the early work of Haitian writer Jacques Roumain, beginning with his story "Préface à la vie d'un bureaucrate" and working toward a volume that would gather the stories of _La Proie et l'ombre_, the novella _La Montagne ensorcelée_, and a selection of his journalism and poetry.
 
 </div>
 
@@ -48,7 +48,7 @@ In addition, I am editing two volumes on toxicity: _Toxic Narratives: Global Per
 
 ## Education {.section-title}
 
-- **PhD in Comparative Literature and French**, University of California, Santa Barbara, 2023
+- **PhD in Comparative Literature and French**, University of California, Santa Barbara, 2023\
   Dissertation: _From Messiahs to Mangroves: Towards a Caribbean Eco-Epistemology_ [[link](https://www.proquest.com/openview/e0214c5582408015f9e7a6c24c6fdab8/1?pq-origsite=gscholar&cbl=18750&diss=y)]
 
 - **MA in Comparative Literature and French**, University of California, Santa Barbara, 2018
@@ -58,7 +58,6 @@ In addition, I am editing two volumes on toxicity: _Toxic Narratives: Global Per
 
 ## Teaching Experience and Philosophy {.section-title}
 
-::: columns
 - Visiting Assistant Professor of French & Francophone Studies, Soka University (2024–26)
 
 - Visiting Assistant Professor of French, Skidmore College (2023–24)
@@ -71,7 +70,7 @@ In addition, I am editing two volumes on toxicity: _Toxic Narratives: Global Per
 
 I am committed to student-centered teaching in my courses, helping cultivate vital skills at a time when education is actively threatened. With extensive teaching experience at both liberal arts colleges and research universities, I am adept at fostering inclusive classrooms and connecting learning to critical issues, such as climate concerns, social justice, and knowledge in the age of AI.
 
-**Selected Courses**
+### Selected Courses
 
 - Decolonial Ecologies of the Caribbean
 
@@ -88,9 +87,6 @@ I am committed to student-centered teaching in my courses, helping cultivate vit
 - The Anthropocene: Rethinking the Human-Environment Relation
 
 - Ethical Consumption under Capitalism
-
-
-:::
 
 
 ## Publications {.section-title}
